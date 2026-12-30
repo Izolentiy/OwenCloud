@@ -1,0 +1,39 @@
+{
+  "Thresholds": {
+    "CO": {
+      "Normal": 3.0,
+      "Elevated": 20.0
+    },
+    "SO2": {
+      "Normal": 0.2,
+      "Elevated": 2.0
+    },
+    "NO2": {
+      "Normal": 0.2,
+      "Elevated": 2.0
+    },
+    "PM2.5": {
+      "Normal": 15.0,
+      "Elevated": 35.0
+    },
+    "Температура": {
+      "Normal": 27.0,
+      "Elevated": 40.0
+    },
+    "Влажность": {
+      "Normal": 50.0,
+      "Elevated": 100.0
+    }
+  },
+  "Map": {
+    "DefaultLat": 55.7558,
+    "DefaultLng": 37.6173,
+    "DefaultZoom": 10,
+    "MinZoom": 2,
+    "MaxZoom": 18
+  },
+  "Api": {
+    "BaseUrl": "https://api.owencloud.ru/v1/",
+    "TimeoutSeconds": 30
+  }
+}
